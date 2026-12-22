@@ -1,0 +1,10 @@
+requests
+pydantic
+python-dotenv
+pymupdf
+geopy
+google-genai
+pandas
+scikit-learn
+sentence-transformers
+ollama

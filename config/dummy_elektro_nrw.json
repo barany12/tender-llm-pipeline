@@ -1,0 +1,59 @@
+{
+  "company_name": "RheinVolt Elektro- & Energietechnik GmbH",
+  "description": "Mittelständischer Fachbetrieb für gewerbliche und öffentliche Elektroinstallationen, strukturierte Netzwerktechnik, Gebäudeautomation/Kontrollsysteme sowie schlüsselfertige Photovoltaik-Anlagen inklusive Speicher- und Ladeinfrastruktur.",
+  "location": {
+    "city": "Düsseldorf",
+    "postal_code": "40213",
+    "country_code": "DEU",
+    "nationwide": true,
+    "max_radius_km": null
+  },
+  "cpv_prefixes": [
+    "4531",
+    "0933",
+    "45311",
+    "45314",
+    "45315"
+  ],
+  "keywords_include": [
+    "Elektroinstallation",
+    "Starkstrom",
+    "Schwachstrom",
+    "Netzwerktechnik",
+    "Gebäudeautomation",
+    "Kontrollsysteme",
+    "Photovoltaik",
+    "PV-Anlage",
+    "Schaltanlage",
+    "Beleuchtungsanlage",
+    "E-Mobilität",
+    "Wallbox"
+  ],
+  "keywords_exclude": [
+    "Straßenbau",
+    "Tiefbau",
+    "Rohbau",
+    "Abbrucharbeiten",
+    "Malerarbeiten",
+    "Dachdeckerarbeiten",
+    "Landschaftsbau",
+    "Hochspannungsfreileitung",
+    "Umspannwerk 380 kV"
+  ],
+  "min_days_until_deadline": 3,
+  "certifications_and_capabilities": [
+    "Elektrotechnik-Meisterbetrieb",
+    "Eintragung im Installateurverzeichnis des Netzbetreibers",
+    "VDE-geprüfte Facherrichtung und Prüfung (DIN VDE 0100 / 0105)",
+    "KNX-zertifizierter Systemintegrator",
+    "Fachbetrieb für Photovoltaik-Systeme und Batteriespeicher",
+    "DIN 14675 Fachfirma für Brandmeldeanlagen"
+  ],
+  "ko_criteria": [
+    "Reine Planungs-, Gutachter- oder Ingenieurleistungen ohne Bauausführung",
+    "Arbeiten an Höchstspannungsnetzen über 30 kV (z. B. Übertragungsnetze)",
+    "Umfangreiche Erdbau- oder Straßenbauarbeiten als Hauptleistung (> 30 % des Auftragswerts)",
+    "Geforderte Ausführungsfrist unter 14 Kalendertagen bei Großprojekten",
+    "Verpflichtender Einsatz als Generalunternehmer für schlüsselfertigen Hochbau"
+  ]
+}

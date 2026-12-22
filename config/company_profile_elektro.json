@@ -1,0 +1,57 @@
+{
+  "company_name": "Elektrotechnik Meier GmbH",
+  "profile_description": "Mittelständischer Elektrohandwerks-Meisterbetrieb (ca. 35 Mitarbeitende) mit Sitz in Hildesheim im Raum Hannover/Hildesheim. Kernkompetenzen sind Stark- und Schwachstrominstallationen im öffentlichen und gewerblichen Hochbau (Schulen, Verwaltungsgebäude, Kitas, Kliniken), Innen- und Außenbeleuchtung, Schaltanlagenbau bis Niederspannung/Mittelspannung (< 30 kV), strukturierte Netzwerktechnik, Brandmelde- und Sicherheitsanlagen sowie Photovoltaik- und E-Mobilitäts-Ladeinfrastruktur. Typisches Projektvolumen liegt zwischen 50.000 EUR und 2,5 Mio. EUR netto im Umkreis von maximal 100 km um Hildesheim.",
+  "location": {
+    "city": "Hildesheim",
+    "postal_code": "31134",
+    "country_code": "DE",
+    "nationwide": false,
+    "max_radius_km": 100.0
+  },
+  "cpv_prefixes": [
+    "4531",
+    "3168",
+    "4530"
+  ],
+  "positive_keywords": [
+    "Elektro",
+    "Starkstrom",
+    "Schwachstrom",
+    "Beleuchtung",
+    "Photovoltaik",
+    "PV",
+    "Schaltanlage",
+    "Brandmelde",
+    "Netzwerktechnik",
+    "Ladeinfrastruktur"
+  ],
+  "blacklist_keywords": [
+    "Tiefbau",
+    "Straßenbau",
+    "Kanalbau",
+    "Brückenbau",
+    "Abbruch",
+    "Abriss",
+    "Dachdecker",
+    "Gerüstbau",
+    "Landschaftsbau",
+    "Gartenbau"
+  ],
+  "min_days_to_deadline": 7,
+  "certifications_and_capabilities": [
+    "Elektrotechnik-Meisterbetrieb (HWK Hannover)",
+    "Eintragung im Installateurverzeichnis der Netzbetreiber",
+    "VDE-geprüfte Facherrichtung und Prüfung (DIN VDE 0100 / 0105)",
+    "DIN 14675 zertifizierte Fachfirma für Brandmeldeanlagen",
+    "KNX-Partner für Gebäudeautomation",
+    "Fachbetrieb für Photovoltaik-Anlagen und Ladeinfrastruktur"
+  ],
+  "ko_criteria": [
+    "Ausführungsort liegt mehr als 100 km entfernt vom Firmensitz in Hildesheim",
+    "Reine Tiefbau-, Straßenbau-, Kanalbau-, Rohbau-, Dachdecker- oder Landschaftsbauleistungen ohne wesentliches Elektrogewerk",
+    "Hochspannungs- und Übertragungsnetzbau über 30 kV (z. B. 110/380 kV Umspannwerke oder Freileitungen)",
+    "Reine Planungs-, Ingenieur- oder Gutachterleistungen ohne Bauausführung",
+    "Zwingende Vergabe als Generalunternehmer für schlüsselfertigen Gesamthochbau",
+    "Geschätztes Auftragsvolumen übersteigt 2,5 Mio. EUR netto (KMU-Kapazitätsgrenze)"
+  ]
+}

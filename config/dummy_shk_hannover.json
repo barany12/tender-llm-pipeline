@@ -1,0 +1,57 @@
+{
+  "company_name": "LeineTherm Gebäudetechnik GmbH",
+  "description": "Regionaler SHK-Fachbetrieb im Raum Hannover für Heizungs-, Sanitär-, Klima- und Lüftungstechnik in öffentlichen Liegenschaften sowie spezialisierte Leckortung und komplette Badsanierung.",
+  "location": {
+    "city": "Hannover",
+    "postal_code": "30159",
+    "country_code": "DEU",
+    "nationwide": false,
+    "max_radius_km": 60
+  },
+  "cpv_prefixes": [
+    "4533",
+    "45232",
+    "45331",
+    "45332"
+  ],
+  "keywords_include": [
+    "Heizung",
+    "Sanitär",
+    "Klimatechnik",
+    "Lüftungstechnik",
+    "RLT-Anlage",
+    "Wärmepumpe",
+    "Fernwärme",
+    "Leckortung",
+    "Badsanierung",
+    "Trinkwasserinstallation",
+    "Rohrleitungsbau",
+    "SHK"
+  ],
+  "keywords_exclude": [
+    "Elektroinstallation",
+    "Photovoltaik",
+    "Straßenbau",
+    "Asbestsanierung",
+    "Gerüstbau",
+    "Dachabdichtung",
+    "Industriekesselbau > 10 MW",
+    "Schwimmbad-Betonbau"
+  ],
+  "min_days_until_deadline": 3,
+  "certifications_and_capabilities": [
+    "SHK-Meisterbetrieb",
+    "DVGW-zertifizierter Fachbetrieb (Gas- und Trinkwasserinstallation)",
+    "Sachkundenachweis nach ChemKlimaschutzV (Kälteschein Kategorie I)",
+    "Fachbetrieb nach Wasserhaushaltsgesetz (WHG)",
+    "Zertifizierte Leckortung und Gebäudethermografie",
+    "Trinkwasserhygiene-Schulung nach VDI 6023"
+  ],
+  "ko_criteria": [
+    "Ausführungsort liegt außerhalb des maximalen Einsatzradius von 60 km um Hannover",
+    "Reine Fernwärme-Tiefbaulose im öffentlichen Straßenraum ohne gebäudetechnische Anbindung",
+    "Geforderte Kälteanlagen-Leistungen ohne gültige Kälteschein-Abgrenzung (> 500 kW Industriekälte)",
+    "Zwingend geforderte VOB-Bürgschaft oder Mindestumsatz-Nachweis über 15 Mio. EUR p. a.",
+    "Reine Wartungsverträge mit 24/7-Notdienst außerhalb der Region Hannover"
+  ]
+}
